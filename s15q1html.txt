@@ -1,0 +1,27 @@
+<html>
+   <body>
+      <form action="setA2.php" method="GET">
+         Enter String : <input type="text" name="n1"/>
+         <br />
+         <br />
+         <input type="radio" name="op" value="1"/>
+         1.To select first 5 words of string...
+         <br />
+         <input type="radio" name="op" value="2"/>
+         2.string to lowrrcase and then titlecase...
+         <br />
+         <input type="radio" name="op" value="3"/>
+         3.pad string from both side with *....
+         <br/>
+         <input type="radio" name="op" value="4"/>
+         4.remove whitespace from begining...
+         <br>
+         <input type="radio" name="op" value="5"/>
+         5.find rev of given string ....
+         <br/>
+         <br/>
+         <input type="submit"/>
+      </form>
+   </body>
+</html>
+

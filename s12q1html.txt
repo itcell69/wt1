@@ -1,0 +1,21 @@
+<html>
+<body>
+    <form action="S12.php" method="post">
+        enter a:
+        <input type="int" name="a"><br>
+        enter b:
+        <input type="int" name="b"><br>
+        Choose the Arithmetic oprtns :<br>
+        1:'+'
+        <input type="radio" name="op" value="1"><br>
+        2:'-'
+        <input type="radio" name="op" value="2"><br>
+        3:'/'
+        <input type="radio" name="op" value="3"><br>
+        4:'*'
+        <input type="radio" name="op" value="4"><br>
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>
+

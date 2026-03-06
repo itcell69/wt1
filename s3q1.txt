@@ -1,0 +1,22 @@
+<html>
+<head>
+    <style>
+        .cpn {
+            background: green;
+            color: red;
+            display: flex;
+            justify-content: center;
+            border-radius: 25% 25%;
+            font-family: comic sans ms;
+        }
+        p{
+            color: blue;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 class="cpn">Sankalp Enterprises</h1>
+    <p>This Company is all About Transporting Fruits and Vegetable</p>
+</body>
+</html>

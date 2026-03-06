@@ -1,0 +1,15 @@
+<html>
+    <body>
+        <form action="Slip20.php" method="post">
+            select the option:-<br>
+            a. Split an array into chunks 
+            <input type="radio" name="op" value="1"><br>
+            b. Sort the array by values without changing the keys.
+            <input type="radio" name="op" value="2"><br>
+            c. Filter the even elements from an array.
+            <input type="radio" name="op" value="3"><br>
+            <input type="submit">
+        </form>
+    </body>
+</html>
+

@@ -1,0 +1,15 @@
+
+<?php
+$f1=$_POST['f1'];
+$f2=$_POST['f2'];
+$file1=fopen($f1,"r");
+$file2=fopen($f2,"w");
+while(!feof($file1))
+{
+    $x=fread($file1,filesize($f1));
+    fwrite($file2,$x);
+}
+echo "File Appaend";
+fclose($file1);
+fclose($file2);
+?>
